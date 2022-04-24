@@ -62,3 +62,5 @@
 * Seguridad
 
   Servicio en la nube enfocado en la protección de recursos en la nube, con autenticación de SaaS compatibles, cifrado en tiempo de ejecución, SaaS para definir y auditar datos, certificados para recursos, panel de control para la gestión de seguridad
+
+IBM. (s. f.). IBM Cloud. Recuperado 24 de abril de 2022, de https://www.ibm.com/cloud
